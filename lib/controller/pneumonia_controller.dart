@@ -18,7 +18,6 @@ class PneumoniaController extends ChangeNotifier {
     _initModel();
   }
 
-  // 1. TFLite Model Load Karein
   Future<void> _initModel() async {
     try {
       _interpreter = await Interpreter.fromAsset('assets/pneumonia_model.tflite');

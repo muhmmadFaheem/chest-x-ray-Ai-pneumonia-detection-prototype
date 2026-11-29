@@ -23,7 +23,7 @@ class _HomeViewState extends State<HomeView> {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-        title: const Text("Chest X-Ray AI", style: TextStyle(fontWeight: FontWeight.w600)),
+        title: const Text("Chest X-Ray Detect Pneumonia", style: TextStyle(fontWeight: FontWeight.w600)),
         backgroundColor: Colors.teal,
         foregroundColor: Colors.white,
         centerTitle: true,
@@ -66,7 +66,7 @@ class _HomeViewState extends State<HomeView> {
                               Icon(Icons.monitor_heart_outlined, size: 70, color: Colors.teal.shade300),
                               const SizedBox(height: 12),
                               Text(
-                                "Scan karne ke liye X-Ray upload karein",
+                                "Upload X-ray image",
                                 style: TextStyle(color: Colors.grey.shade600, fontSize: 15),
                               ),
                             ],
@@ -125,7 +125,7 @@ class _HomeViewState extends State<HomeView> {
 
                 // 4. Medical Disclaimer
                 Text(
-                  "Note: Yeh AI tool sirf educational aur screening madad ke liye hai. Final diagnosis ke liye doctor se ruju karein.",
+                  "Note: It's tool only for educational purpose.",
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
                 ),
@@ -144,7 +144,7 @@ class _HomeViewState extends State<HomeView> {
         children: [
           CircularProgressIndicator(color: Colors.teal),
           SizedBox(height: 10),
-          Text("X-Ray analyze ho rahi hai...", style: TextStyle(color: Colors.teal)),
+          Text("Processing....", style: TextStyle(color: Colors.teal)),
         ],
       );
     }

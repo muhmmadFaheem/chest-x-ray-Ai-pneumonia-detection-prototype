@@ -9,8 +9,7 @@ android {
     namespace = "com.example.chest_xray_detection"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
-
-    ...
+    
     androidResources {
         noCompress += "tflite"
     }
