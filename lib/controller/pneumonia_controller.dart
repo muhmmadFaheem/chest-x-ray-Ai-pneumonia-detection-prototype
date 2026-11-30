@@ -22,12 +22,11 @@ class PneumoniaController extends ChangeNotifier {
     try {
       _interpreter = await Interpreter.fromAsset('assets/pneumonia_model.tflite');
     } catch (e) {
-      errorMessage = "Model load karne mein masla aaya: $e";
+      errorMessage = "Something error: $e";
       notifyListeners();
     }
   }
 
-  // 2. Gallery ya Camera se Image Pick Karein
   Future<void> pickAndAnalyzeImage(ImageSource source) async {
     try {
       final XFile? picked = await _picker.pickImage(source: source);
@@ -41,16 +40,15 @@ class PneumoniaController extends ChangeNotifier {
 
       await _runInference(selectedImage!);
     } catch (e) {
-      errorMessage = "Image select nahi ho saki: $e";
+      errorMessage = "Retry: $e";
       isLoading = false;
       notifyListeners();
     }
   }
 
-  // 3. Image Preprocess aur AI Prediction
   Future<void> _runInference(File imageFile) async {
     if (_interpreter == null) {
-      errorMessage = "AI Model abhi load nahi hua.";
+      errorMessage = "AI Model not loaded yet.";
       isLoading = false;
       notifyListeners();
       return;
@@ -66,7 +64,6 @@ class PneumoniaController extends ChangeNotifier {
       return;
     }
 
-    // 224x224 resize aur 0-1 normalization
     final img.Image resized = img.copyResize(decoded, width: 224, height: 224);
     final input = List.generate(
       1,
@@ -79,7 +76,6 @@ class PneumoniaController extends ChangeNotifier {
       ),
     );
 
-    // Output buffer: [1, 2] shape
     final output = List.filled(1 * 2, 0.0).reshape([1, 2]);
     _interpreter!.run(input, output);
 
