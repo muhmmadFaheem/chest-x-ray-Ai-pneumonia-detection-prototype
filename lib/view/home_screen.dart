@@ -42,7 +42,6 @@ class _HomeViewState extends State<HomeView> {
             padding: const EdgeInsets.all(20),
             child: Column(
               children: [
-                // 1. X-Ray Image Card
                 Expanded(
                   flex: 5,
                   child: Container(
@@ -85,7 +84,6 @@ class _HomeViewState extends State<HomeView> {
                   child: Center(child: _buildStatusArea()),
                 ),
 
-                // 3. Action Buttons
                 Row(
                   children: [
                     Expanded(
@@ -123,7 +121,6 @@ class _HomeViewState extends State<HomeView> {
                 ),
                 const SizedBox(height: 16),
 
-                // 4. Medical Disclaimer
                 Text("Note: For educational purposes only.",
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
