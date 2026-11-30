@@ -10,7 +10,7 @@ An end-to-end Deep Learning and cross-platform mobile application built with **T
 
 | Home / Upload Screen | Normal X-Ray Detection | Pneumonia Detection |
 | :---: | :---: | :---: |
-| <img src="screenshots/home.png" width="250" alt="Upload X-ray screen"> | <img src="screenshots/normal.png" width="250" alt="Normal Chest X-Ray result"> | <img src="screenshots/pneumonia.png" width="250" alt="Pneumonia Detected result"> |
+| <img src="screenshots/home.jpg" width="250" alt="Upload X-ray screen"> | <img src="screenshots/normal.jpg" width="250" alt="Normal Chest X-Ray result"> | <img src="screenshots/pneumonia.jpg" width="250" alt="Pneumonia Detected result"> |
 
 ---
 
@@ -45,7 +45,7 @@ An end-to-end Deep Learning and cross-platform mobile application built with **T
 1. **Clone the repository:**
    ```bash
    git clone https://github.com
-   cd chest-xray-ai
+   cd chest-x-ray-AI-pneumonia-detection-prototype
    ```
 2. **Install Flutter dependencies:**
    ```bash
