@@ -10,7 +10,7 @@ An end-to-end Deep Learning and cross-platform mobile application built with **T
 
 | Home / Upload Screen | Normal X-Ray Detection | Pneumonia Detection |
 | :---: | :---: | :---: |
-| <img src="screenshots/home.jpg" width="250" alt="Upload X-ray screen"> | <img src="screenshots/normal.jpg" width="250" alt="Normal Chest X-Ray result"> | <img src="screenshots/pneumonia.jpg" width="250" alt="Pneumonia Detected result"> |
+| <img src="home.jpg" width="250" alt="Upload X-ray screen"> | <img src="normal.jpg" width="250" alt="Normal Chest X-Ray result"> | <img src="pneumonia.jpg" width="250" alt="Pneumonia Detected result"> |
 
 ---
 
@@ -61,4 +61,5 @@ An end-to-end Deep Learning and cross-platform mobile application built with **T
 ## 👨‍💻 Author
 
 **Muhammad Faheem**  
-
+*B.S. Biotechnology | AI & Flutter Developer*  
+[GitHub](https://github.com)
