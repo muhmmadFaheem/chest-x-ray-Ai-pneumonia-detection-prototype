@@ -44,7 +44,7 @@ An end-to-end Deep Learning and cross-platform mobile application built with **T
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/muhmmadFaheem/chest-x-ray-Ai-pneumonia-detection-prototype.git
    cd chest-x-ray-AI-pneumonia-detection-prototype
    ```
 2. **Install Flutter dependencies:**
