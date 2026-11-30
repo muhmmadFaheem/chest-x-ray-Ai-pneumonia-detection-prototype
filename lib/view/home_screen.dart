@@ -23,7 +23,7 @@ class _HomeViewState extends State<HomeView> {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-        title: const Text("Chest X-Ray Detect Pneumonia", style: TextStyle(fontWeight: FontWeight.w600)),
+        title: const Text("Chest X-Ray AI", style: TextStyle(fontWeight: FontWeight.w600)),
         backgroundColor: Colors.teal,
         foregroundColor: Colors.white,
         centerTitle: true,
@@ -124,8 +124,7 @@ class _HomeViewState extends State<HomeView> {
                 const SizedBox(height: 16),
 
                 // 4. Medical Disclaimer
-                Text(
-                  "Note: It's tool only for educational purpose.",
+                Text("Note: For educational purposes only.",
                   textAlign: TextAlign.center,
                   style: TextStyle(fontSize: 11, color: Colors.grey.shade600),
                 ),
@@ -144,7 +143,7 @@ class _HomeViewState extends State<HomeView> {
         children: [
           CircularProgressIndicator(color: Colors.teal),
           SizedBox(height: 10),
-          Text("Processing....", style: TextStyle(color: Colors.teal)),
+          Text("Processing...", style: TextStyle(color: Colors.teal)),
         ],
       );
     }
